@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Assistant | Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body class="chat-page">
+    <div class="chat-container">
+        <div class="chat-header">
+            <div class="logo">
+                <div class="logo-icon">VA</div>
+                <div class="logo-text">Voice Assistant</div>
+            </div>
+            <button class="logout-btn" id="logoutBtn">Sign Out</button>
+        </div>
+        
+        <div class="chat-messages" id="chatMessages">
+            <div class="message assistant">
+                <div class="message-content">
+                    <div class="message-avatar">AI</div>
+                    <div class="message-bubble">Ready to assist. Click the microphone to start speaking.</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="input-area">
+            <div class="voice-controls">
+                <button class="record-btn" id="recordBtn">
+                    <svg class="mic-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 3a4 4 0 0 0-4 4v4a4 4 0 0 0 8 0V7a4 4 0 0 0-4-4z"/>
+                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                        <line x1="12" y1="19" x2="12" y2="22"/>
+                        <line x1="9" y1="22" x2="15" y2="22"/>
+                    </svg>
+                    <span class="btn-text">Start Recording</span>
+                </button>
+                <div class="status" id="connectionStatus">
+                    <span class="status-dot"></span>
+                    Connecting...
+                </div>
+            </div>
+            
+            <div class="suggestions">
+                <button class="suggestion-chip" onclick="sendSuggestion('What services do you offer?')">What services do you offer?</button>
+                <button class="suggestion-chip" onclick="sendSuggestion('Tell me about your capabilities')">Tell me about your capabilities</button>
+                <button class="suggestion-chip" onclick="sendSuggestion('Calculate 15 × 23')">Calculate 15 × 23</button>
+                <button class="suggestion-chip" onclick="sendSuggestion('Help plan my schedule')">Help plan my schedule</button>
+            </div>
+            
+            <div class="text-input">
+                <input type="text" id="textInput" placeholder="Type your message...">
+                <button id="sendTextBtn">Send</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/static/js/chat.js"></script>
+</body>
+</html>
