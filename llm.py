@@ -12,7 +12,7 @@ GROQ_TTS_MODEL = os.getenv("GROQ_TTS_MODEL", "canopylabs/orpheus-v1-english")
 GROQ_TTS_VOICE = os.getenv("GROQ_TTS_VOICE", "troy")
 SYSTEM_PROMPT = os.getenv("SYSTEM_PROMPT", "You are a helpful, friendly personal assistant. Keep responses short.")
 
-# Initialize Groq client
+
 groq_client = AsyncGroq(api_key=GROQ_API_KEY)
 
 class LLMHandler:
